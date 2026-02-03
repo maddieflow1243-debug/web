@@ -1,0 +1,27 @@
+header img{
+    height: 170px;
+    background-color:rgb(68, 68, 0)
+}
+header{
+    text-align: center;
+    background-color: #f1d68b;
+    padding: 20px;
+   
+}
+nav a{
+    text-decoration: dotted;
+    color:#7e6010;
+    padding:  10px 50px;
+    font-size: 16px;
+    & :hover{
+        color:rgb(255, 255, 255);
+         transition: 1.5s;
+    }
+}
+nav a:hover{
+    color:rgb(194, 120, 78);
+    border-radius: 0px 20px;
+    box-shadow: 5px 5px 5px;
+    transition: 1s;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
